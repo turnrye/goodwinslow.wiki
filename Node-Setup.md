@@ -1,0 +1,6 @@
+- Provision initially with Ubuntu 22.04.1 LTS
+- User turnrye
+- Copy to ansible/inventory/hosts.yml
+- task ansible:ping
+- task ansible:prepare -- --limit ______host______
+- task ansible:install -- --limit ______host______
